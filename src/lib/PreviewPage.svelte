@@ -47,12 +47,12 @@ function pushToPage() {
     </div>
     <h2 class="card-title">{previewContent[lang].title}</h2>
     <p class="card-paragraph">{previewContent[lang].paragraph}</p>
-    <a class="card-link">{previewContent[lang].link}</a>
+    <a class="card-link" href="https://support.bell.ca/mobility/self_serve_options/bell-self-serve-app">{previewContent[lang].link}</a>
     <button class="card-button" on:click={pushToPage}>{previewContent[lang].btntext}</button>
 
     <div class="sep"></div>
     <h3 class="card-footer">{previewContent[lang].footerheader}</h3>
-    <a class="card-footer-link" href="#">{previewContent[lang].footerlink}</a>
+    <a class="card-footer-link" href="https://support.bell.ca/mobility/self_serve_options/bell-self-serve-app">{previewContent[lang].footerlink}</a>
 </div>
     <div class="card fr-card">
     <div class="card-logo-background">
@@ -60,12 +60,12 @@ function pushToPage() {
     </div>
     <h2 class="card-title">{previewContent[frlang].title}</h2>
     <p class="card-paragraph">{previewContent[frlang].paragraph}</p>
-    <a class="card-link" href="#">{previewContent[frlang].link}</a>
+    <a class="card-link" href="https://support.bell.ca/mobility/self_serve_options/bell-self-serve-app">{previewContent[frlang].link}</a>
     <button class="card-button" on:click={pushToPage}>{previewContent[frlang].btntext}</button>
 
     <div class="sep"></div>
     <h3 class="card-footer">{previewContent[frlang].footerheader}</h3>
-    <a class="card-footer-link" href="#">{previewContent[frlang].footerlink}</a>
+    <a class="card-footer-link" href="https://support.bell.ca/mobility/self_serve_options/bell-self-serve-app">{previewContent[frlang].footerlink}</a>
 </div>
 </div>
 

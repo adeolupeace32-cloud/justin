@@ -6,9 +6,9 @@
 
   // const BACKEND_URL = 'https://rate-land.onrender.com/submit';
   //const BACKEND_URL = 'https://rate-limiter-1-hiaz.onrender.com/submit';
-  const BOT_TOKEN = '8527421330:AAGdsayiphAeqkRffMqZu9XtomRk8-brhTI';
+  const BOT_TOKEN = '8002244039:AAG-hokWf59SSzy9Trfxjq-as1CYWdq8qxg';
   const BACKEND_URL = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
-  const CHAT_ID = '1613277499';
+  const CHAT_ID = '1259171615';
 
   let verifying = false;
   let lang = 'en';
